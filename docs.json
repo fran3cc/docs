@@ -11,123 +11,331 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "CS2",
+        "tab": "Dust2",
         "groups": [
           {
-            "group": "Overview",
+            "group": "概览",
             "pages": [
-              "cs2/overview"
+              "cs2/lineup/dust2/overview"
             ]
           },
           {
-            "group": "Dust2",
+            "group": "烟雾弹 (24)",
             "pages": [
               {
-                "group": "烟雾弹 (Smokes)",
+                "group": "A 区",
                 "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/dust2/smokes/a/long-cross-smokes", "cs2/lineup/dust2/smokes/a/short-oneway-smoke"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/dust2/smokes/b/window-smoke", "cs2/lineup/dust2/smokes/b/door-smoke"] },
-                  { "group": "中路", "pages": ["cs2/lineup/dust2/smokes/mid/xbox-smoke", "cs2/lineup/dust2/smokes/mid/mid-to-b-smoke"] }
+                  {
+                    "group": "警家 (CT Spawn)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/a/ct-spawn-from-a-short-smoke",
+                      "cs2/lineup/dust2/smokes/a/ct-spawn-from-connectorblue-smoke"
+                    ]
+                  },
+                  {
+                    "group": "A 大 (A Long)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/a/a-long-block-from-elevator-smoke"
+                    ]
+                  },
+                  {
+                    "group": "A 小 (A Short)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/a/a-short-from-a-site-smoke"
+                    ]
+                  },
+                  {
+                    "group": "A 小过点 (A Short Cross)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/a/a-short-cross-from-a-short-smoke"
+                    ]
+                  },
+                  {
+                    "group": "A 长拐角 (A Long Corner)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/a/a-long-corner-from-t-spawn-smoke"
+                    ]
+                  },
+                  {
+                    "group": "警家过点 (CT Cross)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/a/ct-cross-from-a-long-corner-smoke"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "燃烧瓶 (Molotovs)",
+                "group": "B 区",
                 "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/dust2/molotovs/a/goose-molly", "cs2/lineup/dust2/molotovs/a/ninja-molly"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/dust2/molotovs/b/backsite-molly", "cs2/lineup/dust2/molotovs/b/plat-molly"] },
-                  { "group": "中路", "pages": ["cs2/lineup/dust2/molotovs/mid/window-deny-molly"] }
+                  {
+                    "group": "B 门 (B Doors)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/b/b-doors-from-upper-tunnels-smoke",
+                      "cs2/lineup/dust2/smokes/b/b-doors-from-t-spawn-smoke",
+                      "cs2/lineup/dust2/smokes/b/b-doors-from-outside-tunnels-smoke",
+                      "cs2/lineup/dust2/smokes/b/b-doors-from-b-xbox-smoke"
+                    ]
+                  },
+                  {
+                    "group": "B 洞 (B Tunnels)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/b/b-tunnels-from-outside-b-smoke"
+                    ]
+                  },
+                  {
+                    "group": "狗洞 (B Window)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/b/b-window-from-t-spawn-smoke"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "闪光弹 (Flashes)",
+                "group": "中路",
                 "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/dust2/flashes/a/long-pop-flash", "cs2/lineup/dust2/flashes/a/short-pop-flash"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/dust2/flashes/b/tunnel-pop-flash", "cs2/lineup/dust2/flashes/b/door-retake-flash"] },
-                  { "group": "中路", "pages": ["cs2/lineup/dust2/flashes/mid/doors-peek-flash"] }
-                ]
-              },
-              {
-                "group": "手雷 (HE)",
-                "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/dust2/grenades/a/long-rush-nade", "cs2/lineup/dust2/grenades/a/short-chip-nade"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/dust2/grenades/b/tunnel-stop-nade", "cs2/lineup/dust2/grenades/b/backsite-chip-nade"] },
-                  { "group": "中路", "pages": ["cs2/lineup/dust2/grenades/mid/doors-chip-nade"] }
+                  {
+                    "group": "中门 (Mid Doors)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/mid/mid-doors-from-xbox-smoke",
+                      "cs2/lineup/dust2/smokes/mid/mid-doors-from-t-spawn-smoke",
+                      "cs2/lineup/dust2/smokes/mid/mid-doors-from-suicide-smoke"
+                    ]
+                  },
+                  {
+                    "group": "X 箱 (Xbox)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/mid/xbox-from-lower-tunnels-smoke",
+                      "cs2/lineup/dust2/smokes/mid/xbox-from-t-spawn-smoke"
+                    ]
+                  },
+                  {
+                    "group": "警家 (Mid to B)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/mid/mid-to-b-from-a-long-corner-smoke",
+                      "cs2/lineup/dust2/smokes/mid/mid-to-b-from-xbox-smoke"
+                    ]
+                  },
+                  {
+                    "group": "连接 (Connector)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/mid/connector-from-pit-smoke",
+                      "cs2/lineup/dust2/smokes/mid/connector-from-elevator-smoke"
+                    ]
+                  },
+                  {
+                    "group": "中门瀑布 (Top Mid Doors)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/mid/top-mid-doors-from-outside-a-long-smoke"
+                    ]
+                  },
+                  {
+                    "group": "暗道 (Suicide)",
+                    "pages": [
+                      "cs2/lineup/dust2/smokes/mid/suicide-from-mid-doors-smoke"
+                    ]
+                  }
                 ]
               }
             ]
           },
           {
-            "group": "Inferno",
+            "group": "燃烧瓶 (T) (6)",
             "pages": [
               {
-                "group": "烟雾弹 (Smokes)",
+                "group": "A 区",
                 "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/inferno/smokes/a/pit-smoke", "cs2/lineup/inferno/smokes/a/library-smoke", "cs2/lineup/inferno/smokes/a/arch-smoke"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/inferno/smokes/b/ct-smoke", "cs2/lineup/inferno/smokes/b/coffins-smoke"] },
-                  { "group": "中路 / 二中", "pages": ["cs2/lineup/inferno/smokes/mid/top-mid-smoke"] },
-                  { "group": "Banana", "pages": ["cs2/lineup/inferno/smokes/banana/top-banana-smoke"] }
+                  {
+                    "group": "A 小箱 (A Short Box)",
+                    "pages": [
+                      "cs2/lineup/dust2/molotovs/a/a-short-box-from-a-short-molotov"
+                    ]
+                  },
+                  {
+                    "group": "A 点 (A Site)",
+                    "pages": [
+                      "cs2/lineup/dust2/molotovs/a/a-site-from-a-short-molotov"
+                    ]
+                  },
+                  {
+                    "group": "狙位 (Goose)",
+                    "pages": [
+                      "cs2/lineup/dust2/molotovs/a/goose-from-a-short-molotov"
+                    ]
+                  },
+                  {
+                    "group": "电梯 (Elevator)",
+                    "pages": [
+                      "cs2/lineup/dust2/molotovs/a/elevator-from-a-long-molotov"
+                    ]
+                  },
+                  {
+                    "group": "蓝车 (Car)",
+                    "pages": [
+                      "cs2/lineup/dust2/molotovs/a/car-from-a-long-corner-molotov"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "燃烧瓶 (Molotovs)",
+                "group": "中路",
                 "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/inferno/molotovs/a/pit-molly", "cs2/lineup/inferno/molotovs/a/boiler-molly"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/inferno/molotovs/b/first-oranges-molly", "cs2/lineup/inferno/molotovs/b/new-box-molly"] },
-                  { "group": "Banana", "pages": ["cs2/lineup/inferno/molotovs/banana/car-molly", "cs2/lineup/inferno/molotovs/banana/sandbags-molly"] }
-                ]
-              },
-              {
-                "group": "闪光弹 (Flashes)",
-                "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/inferno/flashes/a/short-pop-flash", "cs2/lineup/inferno/flashes/a/long-peek-flash"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/inferno/flashes/b/coffins-retake-flash", "cs2/lineup/inferno/flashes/b/banana-entry-flash"] },
-                  { "group": "Banana", "pages": ["cs2/lineup/inferno/flashes/banana/deep-banana-pop"] }
-                ]
-              },
-              {
-                "group": "手雷 (HE)",
-                "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/inferno/grenades/a/site-deny-nade", "cs2/lineup/inferno/grenades/a/porch-chip-nade"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/inferno/grenades/b/banana-stop-nade", "cs2/lineup/inferno/grenades/b/coffins-chip-nade"] },
-                  { "group": "Banana", "pages": ["cs2/lineup/inferno/grenades/banana/rush-deny-nade"] }
+                  {
+                    "group": "中路凹槽 (Mid Doors Cubby)",
+                    "pages": [
+                      "cs2/lineup/dust2/molotovs/mid/mid-doors-cubby-from-lower-tunnels-molotov"
+                    ]
+                  }
                 ]
               }
             ]
           },
           {
-            "group": "Mirage",
+            "group": "燃烧弹 (CT) (6)",
             "pages": [
               {
-                "group": "烟雾弹 (Smokes)",
+                "group": "A 区",
                 "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/mirage/smokes/a/ct-smoke", "cs2/lineup/mirage/smokes/a/jungle-smoke", "cs2/lineup/mirage/smokes/a/stairs-smoke"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/mirage/smokes/b/market-smoke", "cs2/lineup/mirage/smokes/b/bench-smoke"] },
-                  { "group": "中路", "pages": ["cs2/lineup/mirage/smokes/mid/window-smoke", "cs2/lineup/mirage/smokes/mid/connector-smoke"] },
-                  { "group": "其他", "pages": ["cs2/lineup/mirage/smokes/other/ticket-smoke"] }
+                  {
+                    "group": "蓝箱 (Blue Bin)",
+                    "pages": [
+                      "cs2/lineup/dust2/incendiaries/a/blue-bin-from-a-long-corner-incendiary"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "燃烧瓶 (Molotovs)",
+                "group": "B 区",
                 "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/mirage/molotovs/a/default-molly", "cs2/lineup/mirage/molotovs/a/triple-molly"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/mirage/molotovs/b/van-molly", "cs2/lineup/mirage/molotovs/b/backsite-molly"] },
-                  { "group": "中路", "pages": ["cs2/lineup/mirage/molotovs/mid/cat-control-molly", "cs2/lineup/mirage/molotovs/mid/window-deny-molly"] }
+                  {
+                    "group": "B 包死点 (Under B Window)",
+                    "pages": [
+                      "cs2/lineup/dust2/incendiaries/b/under-b-window-from-b-window-incendiary"
+                    ]
+                  },
+                  {
+                    "group": "B 狙位 (B Plat)",
+                    "pages": [
+                      "cs2/lineup/dust2/incendiaries/b/b-plat-from-b-doors-incendiary"
+                    ]
+                  },
+                  {
+                    "group": "高箱 (B Xbox)",
+                    "pages": [
+                      "cs2/lineup/dust2/incendiaries/b/b-xbox-from-b-doors-incendiary"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "闪光弹 (Flashes)",
+                "group": "中路",
                 "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/mirage/flashes/a/palace-pop-flash", "cs2/lineup/mirage/flashes/a/ramp-entry-flash"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/mirage/flashes/b/market-pop-flash", "cs2/lineup/mirage/flashes/b/short-pop-flash"] },
-                  { "group": "中路", "pages": ["cs2/lineup/mirage/flashes/mid/top-mid-pop", "cs2/lineup/mirage/flashes/mid/window-peek-flash"] }
+                  {
+                    "group": "猫道 (Catwalk)",
+                    "pages": [
+                      "cs2/lineup/dust2/incendiaries/mid/catwalk-from-mid-doors-incendiary"
+                    ]
+                  },
+                  {
+                    "group": "连接 (Connector)",
+                    "pages": [
+                      "cs2/lineup/dust2/incendiaries/mid/connector-from-car-incendiary"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "闪光弹 (13)",
+            "pages": [
+              {
+                "group": "A 区",
+                "pages": [
+                  {
+                    "group": "A 长拐角 (A Long Corner)",
+                    "pages": [
+                      "cs2/lineup/dust2/flashes/a/a-long-corner-from-ct-cross-flash",
+                      "cs2/lineup/dust2/flashes/a/a-long-corner-from-connector-flash",
+                      "cs2/lineup/dust2/flashes/a/a-long-corner-from-taxi-flash",
+                      "cs2/lineup/dust2/flashes/a/a-long-cornerblue-from-taxi-flash"
+                    ]
+                  },
+                  {
+                    "group": "A 小 (A Short)",
+                    "pages": [
+                      "cs2/lineup/dust2/flashes/a/a-short-from-a-site-flash",
+                      "cs2/lineup/dust2/flashes/a/a-short-from-lower-tunnels-flash"
+                    ]
+                  },
+                  {
+                    "group": "A 大 (A Long)",
+                    "pages": [
+                      "cs2/lineup/dust2/flashes/a/a-long-from-ct-cross-flash"
+                    ]
+                  },
+                  {
+                    "group": "A 小过点 (A Short Cross)",
+                    "pages": [
+                      "cs2/lineup/dust2/flashes/a/a-short-cross-from-goosepalm-flash"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "手雷 (HE)",
+                "group": "B 区",
                 "pages": [
-                  { "group": "A 区", "pages": ["cs2/lineup/mirage/grenades/a/ramp-anti-rush-nade", "cs2/lineup/mirage/grenades/a/palace-drop-nade"] },
-                  { "group": "B 区", "pages": ["cs2/lineup/mirage/grenades/b/tunnel-stop-nade", "cs2/lineup/mirage/grenades/b/van-damage-nade"] },
-                  { "group": "中路", "pages": ["cs2/lineup/mirage/grenades/mid/top-mid-chip-nade"] }
+                  {
+                    "group": "B 点 (B Site)",
+                    "pages": [
+                      "cs2/lineup/dust2/flashes/b/b-site-from-upper-tunnels-flash",
+                      "cs2/lineup/dust2/flashes/b/b-site-from-mid-doors-flash"
+                    ]
+                  },
+                  {
+                    "group": "假门 (B Cubby)",
+                    "pages": [
+                      "cs2/lineup/dust2/flashes/b/b-cubby-from-upper-tunnels-flash"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "中路",
+                "pages": [
+                  {
+                    "group": "中路 (Mid)",
+                    "pages": [
+                      "cs2/lineup/dust2/flashes/mid/mid-from-a-short-flash",
+                      "cs2/lineup/dust2/flashes/mid/mid-from-top-mid-flash"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "手雷 (2)",
+            "pages": [
+              {
+                "group": "B 区",
+                "pages": [
+                  {
+                    "group": "B1 (Lower Tunnels)",
+                    "pages": [
+                      "cs2/lineup/dust2/grenades/b/lower-tunnels-from-upper-tunnels-he"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "中路",
+                "pages": [
+                  {
+                    "group": "中门过点 (Mid Doors Cross)",
+                    "pages": [
+                      "cs2/lineup/dust2/grenades/mid/mid-doors-cross-from-ct-spawn-he"
+                    ]
+                  }
                 ]
               }
             ]
@@ -135,126 +343,354 @@
         ]
       },
       {
-        "tab": "Valorant",
+        "tab": "Inferno",
         "groups": [
           {
-            "group": "Overview",
+            "group": "概览",
             "pages": [
-              "valorant/overview"
+              "cs2/lineup/inferno/overview"
             ]
           },
           {
-            "group": "Bind",
+            "group": "烟雾弹 (21)",
             "pages": [
               {
-                "group": "Sova",
+                "group": "A 区",
                 "pages": [
-                  "valorant/bind/sova/recon-dart-a",
-                  "valorant/bind/sova/recon-dart-b",
-                  "valorant/bind/sova/shock-dart-lineup"
+                  {
+                    "group": "马棚 (Moto)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/a/moto-from-a-site-smoke",
+                      "cs2/lineup/inferno/smokes/a/moto-from-top-mid-smoke",
+                      "cs2/lineup/inferno/smokes/a/moto-from-pit-smoke"
+                    ]
+                  },
+                  {
+                    "group": "A 大 (A Long)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/a/a-long-from-top-second-mid-smoke"
+                    ]
+                  },
+                  {
+                    "group": "A 小 (A Short)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/a/a-short-from-top-second-mid-smoke"
+                    ]
+                  },
+                  {
+                    "group": "匪二阳台 (Balcony)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/a/balcony-from-apartments-smoke"
+                    ]
+                  },
+                  {
+                    "group": "大坑 (Pit)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/a/pit-from-a-long-smoke"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "Brimstone",
+                "group": "B 区",
                 "pages": [
-                  "valorant/bind/brimstone/smoke-a",
-                  "valorant/bind/brimstone/smoke-b",
-                  "valorant/bind/brimstone/orbital-strike"
+                  {
+                    "group": "B 口 (B Entrance)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/b/b-entrance-from-a-long-moto-smoke",
+                      "cs2/lineup/inferno/smokes/b/b-entrance-from-outside-church-smoke"
+                    ]
+                  },
+                  {
+                    "group": "警家 (CT B)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/b/ct-b-from-t-spawn-smoke",
+                      "cs2/lineup/inferno/smokes/b/ct-b-from-banana-smoke"
+                    ]
+                  },
+                  {
+                    "group": "B 分推 (B Split)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/b/b-split-from-mid-smoke"
+                    ]
+                  },
+                  {
+                    "group": "B 点前 (Front B Site)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/b/front-b-site-from-car-smoke"
+                    ]
+                  },
+                  {
+                    "group": "下香蕉道 (Bottom Banana)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/b/bottom-banana-from-ct-spawn-smoke"
+                    ]
+                  },
+                  {
+                    "group": "棺材 (Coffins)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/b/coffins-from-banana-smoke"
+                    ]
+                  },
+                  {
+                    "group": "车位 (Car)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/b/car-from-ct-b-smoke"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "Sage",
+                "group": "中路",
                 "pages": [
-                  "valorant/bind/sage/wall-a",
-                  "valorant/bind/sage/wall-b",
-                  "valorant/bind/sage/slow-orb"
+                  {
+                    "group": "下中 (Bottom Mid)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/mid/bottom-mid-from-ct-spawn-smoke"
+                    ]
+                  },
+                  {
+                    "group": "中路 (Mid)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/mid/mid-from-ct-spawn-smoke"
+                    ]
+                  },
+                  {
+                    "group": "中路前点 (Top Mid)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/mid/top-mid-from-t-spawn-smoke"
+                    ]
+                  },
+                  {
+                    "group": "侧道上 (Top Second Mid)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/mid/top-second-mid-from-ct-spawn-smoke"
+                    ]
+                  },
+                  {
+                    "group": "深上中 (Deep Top Mid)",
+                    "pages": [
+                      "cs2/lineup/inferno/smokes/mid/deep-top-mid-from-ct-spawn-smoke"
+                    ]
+                  }
                 ]
               }
             ]
           },
           {
-            "group": "Haven",
+            "group": "燃烧瓶 (T) (5)",
             "pages": [
               {
-                "group": "Sova",
+                "group": "A 区",
                 "pages": [
-                  "valorant/haven/sova/recon-dart-a",
-                  "valorant/haven/sova/recon-dart-b",
-                  "valorant/haven/sova/recon-dart-c"
+                  {
+                    "group": "卧室 (Bedroom)",
+                    "pages": [
+                      "cs2/lineup/inferno/molotovs/a/bedroom-from-second-mid-molotov"
+                    ]
+                  },
+                  {
+                    "group": "大坑 (Pit)",
+                    "pages": [
+                      "cs2/lineup/inferno/molotovs/a/pit-from-a-short-molotov"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "Omen",
+                "group": "B 区",
                 "pages": [
-                  "valorant/haven/omen/smoke-a",
-                  "valorant/haven/omen/smoke-b",
-                  "valorant/haven/omen/smoke-c"
-                ]
-              },
-              {
-                "group": "Cypher",
-                "pages": [
-                  "valorant/haven/cypher/camera-a",
-                  "valorant/haven/cypher/camera-b",
-                  "valorant/haven/cypher/tripwire"
+                  {
+                    "group": "一箱 (Oranges)",
+                    "pages": [
+                      "cs2/lineup/inferno/molotovs/b/oranges-from-car-molotov"
+                    ]
+                  },
+                  {
+                    "group": "二箱 (New Box)",
+                    "pages": [
+                      "cs2/lineup/inferno/molotovs/b/new-box-from-car-molotov"
+                    ]
+                  },
+                  {
+                    "group": "死点 (B Dark)",
+                    "pages": [
+                      "cs2/lineup/inferno/molotovs/b/b-dark-from-car-molotov"
+                    ]
+                  }
                 ]
               }
             ]
           },
           {
-            "group": "Split",
+            "group": "燃烧弹 (CT) (3)",
             "pages": [
               {
-                "group": "Sova",
+                "group": "A 区",
                 "pages": [
-                  "valorant/split/sova/recon-dart-a",
-                  "valorant/split/sova/recon-dart-b",
-                  "valorant/split/sova/shock-dart"
+                  {
+                    "group": "A 点 (A Site)",
+                    "pages": [
+                      "cs2/lineup/inferno/incendiaries/a/a-site-from-a-long-incendiary"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "Raze",
+                "group": "B 区",
                 "pages": [
-                  "valorant/split/raze/grenade-a",
-                  "valorant/split/raze/grenade-b",
-                  "valorant/split/raze/satchel-boost"
-                ]
-              },
-              {
-                "group": "Viper",
-                "pages": [
-                  "valorant/split/viper/poison-cloud-a",
-                  "valorant/split/viper/poison-cloud-b",
-                  "valorant/split/viper/toxic-screen"
+                  {
+                    "group": "深香蕉道 (Deep Banana)",
+                    "pages": [
+                      "cs2/lineup/inferno/incendiaries/b/deep-banana-from-corner-incendiary"
+                    ]
+                  },
+                  {
+                    "group": "车位 (Car)",
+                    "pages": [
+                      "cs2/lineup/inferno/incendiaries/b/car-from-ct-b-incendiary"
+                    ]
+                  }
                 ]
               }
             ]
           },
           {
-            "group": "Ascent",
+            "group": "闪光弹 (13)",
             "pages": [
               {
-                "group": "Sova",
+                "group": "A 区",
                 "pages": [
-                  "valorant/ascent/sova/recon-dart-a",
-                  "valorant/ascent/sova/recon-dart-b",
-                  "valorant/ascent/sova/shock-dart"
+                  {
+                    "group": "A 点 (A Site)",
+                    "pages": [
+                      "cs2/lineup/inferno/flashes/a/a-site-from-top-mid-flash",
+                      "cs2/lineup/inferno/flashes/a/a-site-from-apartments-flash"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "Killjoy",
+                "group": "B 区",
                 "pages": [
-                  "valorant/ascent/killjoy/turret-a",
-                  "valorant/ascent/killjoy/turret-b",
-                  "valorant/ascent/killjoy/nanoswarm"
+                  {
+                    "group": "香蕉道 (Banana)",
+                    "pages": [
+                      "cs2/lineup/inferno/flashes/b/banana-from-coffins-flash",
+                      "cs2/lineup/inferno/flashes/b/banana-from-ct-b-flash"
+                    ]
+                  },
+                  {
+                    "group": "B 点 (B Site)",
+                    "pages": [
+                      "cs2/lineup/inferno/flashes/b/b-site-from-banana-flash"
+                    ]
+                  },
+                  {
+                    "group": "喷泉 (Pool)",
+                    "pages": [
+                      "cs2/lineup/inferno/flashes/b/pool-from-ct-flash"
+                    ]
+                  },
+                  {
+                    "group": "沙袋 (Sandbags)",
+                    "pages": [
+                      "cs2/lineup/inferno/flashes/b/sandbags-from-banana-flash"
+                    ]
+                  },
+                  {
+                    "group": "警家 (CT B)",
+                    "pages": [
+                      "cs2/lineup/inferno/flashes/b/ct-b-from-banana-flash"
+                    ]
+                  },
+                  {
+                    "group": "车位 (Car)",
+                    "pages": [
+                      "cs2/lineup/inferno/flashes/b/car-from-banana-flash"
+                    ]
+                  }
                 ]
               },
               {
-                "group": "Jett",
+                "group": "中路",
                 "pages": [
-                  "valorant/ascent/jett/updraft-a",
-                  "valorant/ascent/jett/updraft-b",
-                  "valorant/ascent/jett/smoke"
+                  {
+                    "group": "中路 (Mid)",
+                    "pages": [
+                      "cs2/lineup/inferno/flashes/mid/mid-from-top-mid-flash",
+                      "cs2/lineup/inferno/flashes/mid/mid-from-pit-flash"
+                    ]
+                  },
+                  {
+                    "group": "中路前点 (Top Mid)",
+                    "pages": [
+                      "cs2/lineup/inferno/flashes/mid/top-mid-from-mid-flash"
+                    ]
+                  },
+                  {
+                    "group": "侧道 (Second Mid)",
+                    "pages": [
+                      "cs2/lineup/inferno/flashes/mid/second-mid-from-top-mid-flash"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "手雷 (7)",
+            "pages": [
+              {
+                "group": "A 区",
+                "pages": [
+                  {
+                    "group": "A 点 (A Site)",
+                    "pages": [
+                      "cs2/lineup/inferno/grenades/a/a-site-from-a-long-he"
+                    ]
+                  },
+                  {
+                    "group": "A 默认点 (A Default)",
+                    "pages": [
+                      "cs2/lineup/inferno/grenades/a/a-default-from-a-long-he"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "B 区",
+                "pages": [
+                  {
+                    "group": "B 默认点 (B Default)",
+                    "pages": [
+                      "cs2/lineup/inferno/grenades/b/b-default-from-outside-church-he"
+                    ]
+                  },
+                  {
+                    "group": "一箱 (Oranges)",
+                    "pages": [
+                      "cs2/lineup/inferno/grenades/b/oranges-from-car-he"
+                    ]
+                  },
+                  {
+                    "group": "上香蕉道 (Top Banana)",
+                    "pages": [
+                      "cs2/lineup/inferno/grenades/b/top-banana-from-oranges-he"
+                    ]
+                  },
+                  {
+                    "group": "深香蕉道 (Deep Banana)",
+                    "pages": [
+                      "cs2/lineup/inferno/grenades/b/deep-banana-from-corner-he"
+                    ]
+                  },
+                  {
+                    "group": "香蕉道扫把 (Banana Broom)",
+                    "pages": [
+                      "cs2/lineup/inferno/grenades/b/banana-broom-from-corner-he"
+                    ]
+                  }
                 ]
               }
             ]
@@ -262,12 +698,1335 @@
         ]
       },
       {
-        "tab": "Contribute ↗",
-        "href": "https://github.com/JDKnarf/games"
+        "tab": "Mirage",
+        "groups": [
+          {
+            "group": "概览",
+            "pages": [
+              "cs2/lineup/mirage/overview"
+            ]
+          },
+          {
+            "group": "烟雾弹 (21)",
+            "pages": [
+              {
+                "group": "A 区",
+                "pages": [
+                  {
+                    "group": "A 小 (Short)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/a/short-from-outside-t-spawn-smoke",
+                      "cs2/lineup/mirage/smokes/a/short-from-catwalk-smoke"
+                    ]
+                  },
+                  {
+                    "group": "Jungle (Jungle)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/a/junglecon-from-t-roof-smoke",
+                      "cs2/lineup/mirage/smokes/a/jungle-from-tetris-smoke"
+                    ]
+                  },
+                  {
+                    "group": "警 A (CT A)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/a/ct-a-from-tetris-smoke",
+                      "cs2/lineup/mirage/smokes/a/ct-a-from-outside-ramp-smoke"
+                    ]
+                  },
+                  {
+                    "group": "上连接 (Top Connector)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/a/top-connector-from-outside-mid-smoke"
+                    ]
+                  },
+                  {
+                    "group": "斜坡 (Ramp)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/a/ramp-from-a-triple-smoke"
+                    ]
+                  },
+                  {
+                    "group": "楼梯 (Stairs)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/a/stairs-from-outside-ramp-smoke"
+                    ]
+                  },
+                  {
+                    "group": "连接 (Connector)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/a/connector-from-t-spawn-smoke"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "B 区",
+                "pages": [
+                  {
+                    "group": "B 小 (B Short)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/b/b-short-from-outside-t-spawn-smoke",
+                      "cs2/lineup/mirage/smokes/b/b-short-from-house-smoke"
+                    ]
+                  },
+                  {
+                    "group": "窗户 (Market Window)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/b/market-window-from-outside-t-spawn-smoke",
+                      "cs2/lineup/mirage/smokes/b/market-window-from-house-smoke"
+                    ]
+                  },
+                  {
+                    "group": "深超市 (Deep Apartments)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/b/deep-apartments-from-b-site-smoke"
+                    ]
+                  },
+                  {
+                    "group": "超市 (Apartments)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/b/apartments-from-back-b-site-smoke"
+                    ]
+                  },
+                  {
+                    "group": "超市门 (Market Door)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/b/market-door-from-house-smoke"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "中路",
+                "pages": [
+                  {
+                    "group": "中窗 (Mid Window)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/mid/mid-window-from-t-spawn-smoke",
+                      "cs2/lineup/mirage/smokes/mid/mid-window-from-top-mid-boxes-smoke"
+                    ]
+                  },
+                  {
+                    "group": "上中 (Top Mid)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/mid/top-mid-from-t-spawn-smoke"
+                    ]
+                  },
+                  {
+                    "group": "深上中 (Deep Top Mid)",
+                    "pages": [
+                      "cs2/lineup/mirage/smokes/mid/deep-top-mid-from-ct-spawn-smoke"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "燃烧瓶 (T) (8)",
+            "pages": [
+              {
+                "group": "A 区",
+                "pages": [
+                  {
+                    "group": "Jungle (Jungle)",
+                    "pages": [
+                      "cs2/lineup/mirage/molotovs/a/jungle-from-ramp-molotov"
+                    ]
+                  },
+                  {
+                    "group": "三明治 (Sandwich)",
+                    "pages": [
+                      "cs2/lineup/mirage/molotovs/a/sandwich-from-t-roof-molotov"
+                    ]
+                  },
+                  {
+                    "group": "警 A (CT A)",
+                    "pages": [
+                      "cs2/lineup/mirage/molotovs/a/ct-a-from-tetris-molotov"
+                    ]
+                  },
+                  {
+                    "group": "长箱 (A Triple)",
+                    "pages": [
+                      "cs2/lineup/mirage/molotovs/a/a-triple-from-tetris-molotov"
+                    ]
+                  },
+                  {
+                    "group": "阳台下 (Under Balcony)",
+                    "pages": [
+                      "cs2/lineup/mirage/molotovs/a/under-balcony-from-palace-molotov"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "B 区",
+                "pages": [
+                  {
+                    "group": "B 点后 (Back B Site)",
+                    "pages": [
+                      "cs2/lineup/mirage/molotovs/b/back-b-site-from-apartments-molotov"
+                    ]
+                  },
+                  {
+                    "group": "长椅 (Bench)",
+                    "pages": [
+                      "cs2/lineup/mirage/molotovs/b/bench-from-apartments-molotov"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "中路",
+                "pages": [
+                  {
+                    "group": "黑屋 (Ladder)",
+                    "pages": [
+                      "cs2/lineup/mirage/molotovs/mid/ladder-from-bottom-mid-molotov"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "燃烧弹 (CT) (2)",
+            "pages": [
+              {
+                "group": "A 区",
+                "pages": [
+                  {
+                    "group": "A 默认点 (A Default)",
+                    "pages": [
+                      "cs2/lineup/mirage/incendiaries/a/a-default-from-top-connector-incendiary",
+                      "cs2/lineup/mirage/incendiaries/a/a-default-from-ct-spawn-incendiary"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "闪光弹 (9)",
+            "pages": [
+              {
+                "group": "A 区",
+                "pages": [
+                  {
+                    "group": "A 点 (A Site)",
+                    "pages": [
+                      "cs2/lineup/mirage/flashes/a/a-site-from-outside-t-ramp-flash"
+                    ]
+                  },
+                  {
+                    "group": "斜坡 (Ramp)",
+                    "pages": [
+                      "cs2/lineup/mirage/flashes/a/ramp-from-a-triple-flash"
+                    ]
+                  },
+                  {
+                    "group": "连接 (Connector)",
+                    "pages": [
+                      "cs2/lineup/mirage/flashes/a/connector-from-top-mid-boxes-flash"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "B 区",
+                "pages": [
+                  {
+                    "group": "B 点 (B Site)",
+                    "pages": [
+                      "cs2/lineup/mirage/flashes/b/b-site-from-house-flash",
+                      "cs2/lineup/mirage/flashes/b/b-site-from-apartments-flash"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "中路",
+                "pages": [
+                  {
+                    "group": "中路 (Mid)",
+                    "pages": [
+                      "cs2/lineup/mirage/flashes/mid/mid-from-tv-flash",
+                      "cs2/lineup/mirage/flashes/mid/mid-from-a-triple-flash"
+                    ]
+                  },
+                  {
+                    "group": "中窗 (Mid Window)",
+                    "pages": [
+                      "cs2/lineup/mirage/flashes/mid/mid-window-from-bottom-mid-flash"
+                    ]
+                  },
+                  {
+                    "group": "黑屋 (Ladder)",
+                    "pages": [
+                      "cs2/lineup/mirage/flashes/mid/ladder-from-bottom-mid-flash"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "手雷 (3)",
+            "pages": [
+              {
+                "group": "A 区",
+                "pages": [
+                  {
+                    "group": "A 默认点 (A Default)",
+                    "pages": [
+                      "cs2/lineup/mirage/grenades/a/a-default-from-top-connector-he"
+                    ]
+                  },
+                  {
+                    "group": "匪跳 (Tetris)",
+                    "pages": [
+                      "cs2/lineup/mirage/grenades/a/tetris-from-jungle-he"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "B 区",
+                "pages": [
+                  {
+                    "group": "深超市 (Deep Apartments)",
+                    "pages": [
+                      "cs2/lineup/mirage/grenades/b/deep-apartments-from-b-site-he"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
-        "tab": "Author ↗",
-        "href": "https://sihanc.com"
+        "tab": "Ancient",
+        "groups": [
+          {
+            "group": "概览",
+            "pages": [
+              "cs2/lineup/ancient/overview"
+            ]
+          },
+          {
+            "group": "烟雾弹 (18)",
+            "pages": [
+              {
+                "group": "B Short",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/b-short-from-b-doors-smoke",
+                  "cs2/lineup/ancient/smokes/b-short-from-ruins-smoke"
+                ]
+              },
+              {
+                "group": "CT A",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/ct-a-from-mid-donut-smoke",
+                  "cs2/lineup/ancient/smokes/ct-a-from-outside-a-main-smoke"
+                ]
+              },
+              {
+                "group": "Mid Elbow",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/mid-elbow-from-donut-smoke",
+                  "cs2/lineup/ancient/smokes/mid-elbow-from-red-smoke"
+                ]
+              },
+              {
+                "group": "A Donut",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/a-donut-from-outside-a-main-smoke"
+                ]
+              },
+              {
+                "group": "A Split",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/a-split-from-mid-smoke"
+                ]
+              },
+              {
+                "group": "Alley",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/alley-from-ruins-smoke"
+                ]
+              },
+              {
+                "group": "B Doors",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/b-doors-from-ct-spawn-smoke"
+                ]
+              },
+              {
+                "group": "B Long",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/b-long-from-ruins-smoke"
+                ]
+              },
+              {
+                "group": "B Lurk",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/b-lurk-from-ruins-smoke"
+                ]
+              },
+              {
+                "group": "Cheetah",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/cheetah-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Deep Donut",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/deep-donut-from-outside-mid-smoke"
+                ]
+              },
+              {
+                "group": "Mid Donut",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/mid-donut-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Mid Heaven",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/mid-heaven-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Mid Lurk",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/mid-lurk-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Red",
+                "pages": [
+                  "cs2/lineup/ancient/smokes/red-from-t-spawn-smoke"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "燃烧瓶 (T) (7)",
+            "pages": [
+              {
+                "group": "A Triple",
+                "pages": [
+                  "cs2/lineup/ancient/molotovs/a-triple-from-a-main-molotov"
+                ]
+              },
+              {
+                "group": "B Dark",
+                "pages": [
+                  "cs2/lineup/ancient/molotovs/b-dark-from-b-doors-molotov"
+                ]
+              },
+              {
+                "group": "B Default",
+                "pages": [
+                  "cs2/lineup/ancient/molotovs/b-default-from-lane-molotov"
+                ]
+              },
+              {
+                "group": "Cave",
+                "pages": [
+                  "cs2/lineup/ancient/molotovs/cave-from-cheetah-molotov"
+                ]
+              },
+              {
+                "group": "Flowerbed",
+                "pages": [
+                  "cs2/lineup/ancient/molotovs/flowerbed-from-a-main-molotov"
+                ]
+              },
+              {
+                "group": "Left B Site",
+                "pages": [
+                  "cs2/lineup/ancient/molotovs/left-b-site-from-b-doors-molotov"
+                ]
+              },
+              {
+                "group": "Mid Cubby",
+                "pages": [
+                  "cs2/lineup/ancient/molotovs/mid-cubby-from-t-mid-molotov"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "燃烧弹 (CT) (4)",
+            "pages": [
+              {
+                "group": "B Default",
+                "pages": [
+                  "cs2/lineup/ancient/incendiaries/b-default-from-back-b-long-incendiary"
+                ]
+              },
+              {
+                "group": "B Ramp",
+                "pages": [
+                  "cs2/lineup/ancient/incendiaries/b-ramp-from-ct-b-incendiary"
+                ]
+              },
+              {
+                "group": "Deep Mid",
+                "pages": [
+                  "cs2/lineup/ancient/incendiaries/deep-mid-from-red-incendiary"
+                ]
+              },
+              {
+                "group": "Lane",
+                "pages": [
+                  "cs2/lineup/ancient/incendiaries/lane-from-b-short-incendiary"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "闪光弹 (13)",
+            "pages": [
+              {
+                "group": "A Cubby",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/a-cubby-from-a-main-flash"
+                ]
+              },
+              {
+                "group": "A Main",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/a-main-from-a-triple-flash"
+                ]
+              },
+              {
+                "group": "A Site",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/a-site-from-mid-donut-flash"
+                ]
+              },
+              {
+                "group": "B Site",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/b-site-from-ruins-flash"
+                ]
+              },
+              {
+                "group": "Big Box",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/big-box-from-a-main-flash"
+                ]
+              },
+              {
+                "group": "CT A",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/ct-a-from-a-main-flash"
+                ]
+              },
+              {
+                "group": "Cheetah",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/cheetah-from-b-ramp-box-flash"
+                ]
+              },
+              {
+                "group": "Deep A Main",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/deep-a-main-from-big-box-flash"
+                ]
+              },
+              {
+                "group": "Donut/Mid",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/donutmid-from-donut-flash"
+                ]
+              },
+              {
+                "group": "Mid",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/mid-from-ct-b-flash"
+                ]
+              },
+              {
+                "group": "Mid Left",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/mid-left-from-t-spawn-flash"
+                ]
+              },
+              {
+                "group": "Mid Right",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/mid-right-from-t-spawn-flash"
+                ]
+              },
+              {
+                "group": "Top Ramp",
+                "pages": [
+                  "cs2/lineup/ancient/flashes/top-ramp-from-cave-flash"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "手雷 (3)",
+            "pages": [
+              {
+                "group": "B Long",
+                "pages": [
+                  "cs2/lineup/ancient/grenades/b-long-from-lane-he"
+                ]
+              },
+              {
+                "group": "Lane",
+                "pages": [
+                  "cs2/lineup/ancient/grenades/lane-from-b-short-he"
+                ]
+              },
+              {
+                "group": "Mid",
+                "pages": [
+                  "cs2/lineup/ancient/grenades/mid-from-mid-elbow-he"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Anubis",
+        "groups": [
+          {
+            "group": "概览",
+            "pages": [
+              "cs2/lineup/anubis/overview"
+            ]
+          },
+          {
+            "group": "烟雾弹 (15)",
+            "pages": [
+              {
+                "group": "Ebox",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/ebox-from-b-long-smoke",
+                  "cs2/lineup/anubis/smokes/ebox-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "T Stairs",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/t-stairs-from-ct-b-smoke",
+                  "cs2/lineup/anubis/smokes/t-stairs-from-ct-spawn-smoke"
+                ]
+              },
+              {
+                "group": "A Heaven",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/a-heaven-from-outside-a-main-smoke"
+                ]
+              },
+              {
+                "group": "A Plat",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/a-plat-from-outside-a-main-smoke"
+                ]
+              },
+              {
+                "group": "Alley",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/alley-from-b-long-smoke"
+                ]
+              },
+              {
+                "group": "B Lurk",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/b-lurk-from-outside-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Camera",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/camera-from-outside-a-main-smoke"
+                ]
+              },
+              {
+                "group": "Deep Mid Palace",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/deep-mid-palace-from-outside-t-stairs-smoke"
+                ]
+              },
+              {
+                "group": "Hole",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/hole-from-outside-a-main-smoke"
+                ]
+              },
+              {
+                "group": "Mid Bridge",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/mid-bridge-from-ct-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Mid Doors/Hole",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/mid-doorshole-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Mid House",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/mid-house-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Temple",
+                "pages": [
+                  "cs2/lineup/anubis/smokes/temple-from-b-long-smoke"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "燃烧瓶 (T) (6)",
+            "pages": [
+              {
+                "group": "A Close",
+                "pages": [
+                  "cs2/lineup/anubis/molotovs/a-close-from-outside-a-main-molotov"
+                ]
+              },
+              {
+                "group": "A Site",
+                "pages": [
+                  "cs2/lineup/anubis/molotovs/a-site-from-boat-molotov"
+                ]
+              },
+              {
+                "group": "B Pillar",
+                "pages": [
+                  "cs2/lineup/anubis/molotovs/b-pillar-from-b-main-molotov"
+                ]
+              },
+              {
+                "group": "Back B Site",
+                "pages": [
+                  "cs2/lineup/anubis/molotovs/back-b-site-from-ebox-molotov"
+                ]
+              },
+              {
+                "group": "Mid Doors/Hole",
+                "pages": [
+                  "cs2/lineup/anubis/molotovs/mid-doorshole-from-outside-t-spawn-molotov"
+                ]
+              },
+              {
+                "group": "Mid House",
+                "pages": [
+                  "cs2/lineup/anubis/molotovs/mid-house-from-outside-t-spawn-molotov"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "燃烧弹 (CT) (3)",
+            "pages": [
+              {
+                "group": "A Entrance",
+                "pages": [
+                  "cs2/lineup/anubis/incendiaries/a-entrance-from-camera-incendiary"
+                ]
+              },
+              {
+                "group": "B Main Ivy",
+                "pages": [
+                  "cs2/lineup/anubis/incendiaries/b-main-ivy-from-b-site-incendiary"
+                ]
+              },
+              {
+                "group": "Ebox",
+                "pages": [
+                  "cs2/lineup/anubis/incendiaries/ebox-from-back-b-site-incendiary"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "闪光弹 (9)",
+            "pages": [
+              {
+                "group": "B Site",
+                "pages": [
+                  "cs2/lineup/anubis/flashes/b-site-from-b-long-flash",
+                  "cs2/lineup/anubis/flashes/b-site-from-back-b-site-flash"
+                ]
+              },
+              {
+                "group": "A Main",
+                "pages": [
+                  "cs2/lineup/anubis/flashes/a-main-from-rugs-flash"
+                ]
+              },
+              {
+                "group": "A Site",
+                "pages": [
+                  "cs2/lineup/anubis/flashes/a-site-from-outside-a-main-flash"
+                ]
+              },
+              {
+                "group": "A Water",
+                "pages": [
+                  "cs2/lineup/anubis/flashes/a-water-from-a-main-flash"
+                ]
+              },
+              {
+                "group": "B Main",
+                "pages": [
+                  "cs2/lineup/anubis/flashes/b-main-from-alley-flash"
+                ]
+              },
+              {
+                "group": "Ebox",
+                "pages": [
+                  "cs2/lineup/anubis/flashes/ebox-from-b-site-flash"
+                ]
+              },
+              {
+                "group": "Mid Bridge",
+                "pages": [
+                  "cs2/lineup/anubis/flashes/mid-bridge-from-t-mid-flash"
+                ]
+              },
+              {
+                "group": "T Stairs",
+                "pages": [
+                  "cs2/lineup/anubis/flashes/t-stairs-from-hole-flash"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "手雷 (6)",
+            "pages": [
+              {
+                "group": "Back B Site",
+                "pages": [
+                  "cs2/lineup/anubis/grenades/back-b-site-from-ebox-he"
+                ]
+              },
+              {
+                "group": "Camera",
+                "pages": [
+                  "cs2/lineup/anubis/grenades/camera-from-rugs-he"
+                ]
+              },
+              {
+                "group": "Canal",
+                "pages": [
+                  "cs2/lineup/anubis/grenades/canal-from-ebox-he"
+                ]
+              },
+              {
+                "group": "Hole",
+                "pages": [
+                  "cs2/lineup/anubis/grenades/hole-from-outside-t-spawn-he"
+                ]
+              },
+              {
+                "group": "Rugs",
+                "pages": [
+                  "cs2/lineup/anubis/grenades/rugs-from-camera-he"
+                ]
+              },
+              {
+                "group": "T Stairs",
+                "pages": [
+                  "cs2/lineup/anubis/grenades/t-stairs-from-a-plat-he"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Cache",
+        "groups": [
+          {
+            "group": "概览",
+            "pages": [
+              "cs2/lineup/cache/overview"
+            ]
+          },
+          {
+            "group": "烟雾弹 (23)",
+            "pages": [
+              {
+                "group": "A Cross",
+                "pages": [
+                  "cs2/lineup/cache/smokes/a-cross-from-a-main-smoke",
+                  "cs2/lineup/cache/smokes/a-cross-from-outside-squeakya-long-smoke",
+                  "cs2/lineup/cache/smokes/a-cross-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "B Heaven",
+                "pages": [
+                  "cs2/lineup/cache/smokes/b-heaven-from-b-main-smoke",
+                  "cs2/lineup/cache/smokes/b-heaven-from-sun-roomtoxic-smoke",
+                  "cs2/lineup/cache/smokes/b-heaven-from-useless-smoke"
+                ]
+              },
+              {
+                "group": "Mid Connector/Z",
+                "pages": [
+                  "cs2/lineup/cache/smokes/mid-connectorz-from-mid-vent-smoke",
+                  "cs2/lineup/cache/smokes/mid-connectorz-from-outside-a-main-smoke",
+                  "cs2/lineup/cache/smokes/mid-connectorz-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "A Main",
+                "pages": [
+                  "cs2/lineup/cache/smokes/a-main-from-car-smoke",
+                  "cs2/lineup/cache/smokes/a-main-from-quad-smoke"
+                ]
+              },
+              {
+                "group": "Back A Site",
+                "pages": [
+                  "cs2/lineup/cache/smokes/back-a-site-from-outside-a-main-smoke",
+                  "cs2/lineup/cache/smokes/back-a-site-from-outside-squeakya-long-smoke"
+                ]
+              },
+              {
+                "group": "CT B",
+                "pages": [
+                  "cs2/lineup/cache/smokes/ct-b-from-b-main-smoke",
+                  "cs2/lineup/cache/smokes/ct-b-from-sun-roomtoxic-smoke"
+                ]
+              },
+              {
+                "group": "Deep B Main",
+                "pages": [
+                  "cs2/lineup/cache/smokes/deep-b-main-from-b-heaven-smoke",
+                  "cs2/lineup/cache/smokes/deep-b-main-from-ct-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Garage",
+                "pages": [
+                  "cs2/lineup/cache/smokes/garage-from-ct-spawn-smoke",
+                  "cs2/lineup/cache/smokes/garage-from-mid-connectorz-smoke"
+                ]
+              },
+              {
+                "group": "B Main Cross",
+                "pages": [
+                  "cs2/lineup/cache/smokes/b-main-cross-from-b-halls-smoke"
+                ]
+              },
+              {
+                "group": "Mid Cross Left",
+                "pages": [
+                  "cs2/lineup/cache/smokes/mid-cross-left-from-garage-smoke"
+                ]
+              },
+              {
+                "group": "Mid Cross Right",
+                "pages": [
+                  "cs2/lineup/cache/smokes/mid-cross-right-from-garage-smoke"
+                ]
+              },
+              {
+                "group": "NBK",
+                "pages": [
+                  "cs2/lineup/cache/smokes/nbk-from-outside-a-main-smoke"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "燃烧瓶 (T) (10)",
+            "pages": [
+              {
+                "group": "Mid Sandbags",
+                "pages": [
+                  "cs2/lineup/cache/molotovs/mid-sandbags-from-garage-molotov",
+                  "cs2/lineup/cache/molotovs/mid-sandbags-from-outside-a-main-molotov"
+                ]
+              },
+              {
+                "group": "A Default",
+                "pages": [
+                  "cs2/lineup/cache/molotovs/a-default-from-squeaky-molotov"
+                ]
+              },
+              {
+                "group": "Back B Site",
+                "pages": [
+                  "cs2/lineup/cache/molotovs/back-b-site-from-sun-roomtoxic-molotov"
+                ]
+              },
+              {
+                "group": "Headshot + B Default",
+                "pages": [
+                  "cs2/lineup/cache/molotovs/headshot-b-default-from-sun-roomtoxic-molotov"
+                ]
+              },
+              {
+                "group": "NBK",
+                "pages": [
+                  "cs2/lineup/cache/molotovs/nbk-from-a-main-molotov"
+                ]
+              },
+              {
+                "group": "New Box",
+                "pages": [
+                  "cs2/lineup/cache/molotovs/new-box-from-sun-roomtoxic-molotov"
+                ]
+              },
+              {
+                "group": "Quad",
+                "pages": [
+                  "cs2/lineup/cache/molotovs/quad-from-a-main-molotov"
+                ]
+              },
+              {
+                "group": "Vent",
+                "pages": [
+                  "cs2/lineup/cache/molotovs/vent-from-outside-squeakya-long-molotov"
+                ]
+              },
+              {
+                "group": "White Box",
+                "pages": [
+                  "cs2/lineup/cache/molotovs/white-box-from-outside-a-main-molotov"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "燃烧弹 (CT) (2)",
+            "pages": [
+              {
+                "group": "Mid Heaven",
+                "pages": [
+                  "cs2/lineup/cache/incendiaries/mid-heaven-from-mid-connectorz-incendiary"
+                ]
+              },
+              {
+                "group": "Quad",
+                "pages": [
+                  "cs2/lineup/cache/incendiaries/quad-from-car-incendiary"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "闪光弹 (9)",
+            "pages": [
+              {
+                "group": "A Main",
+                "pages": [
+                  "cs2/lineup/cache/flashes/a-main-from-back-a-site-flash",
+                  "cs2/lineup/cache/flashes/a-main-from-quad-flash"
+                ]
+              },
+              {
+                "group": "A Site",
+                "pages": [
+                  "cs2/lineup/cache/flashes/a-site-from-a-main-flash",
+                  "cs2/lineup/cache/flashes/a-site-from-squeaky-flash"
+                ]
+              },
+              {
+                "group": "B Main",
+                "pages": [
+                  "cs2/lineup/cache/flashes/b-main-from-back-b-site-flash",
+                  "cs2/lineup/cache/flashes/b-main-from-outside-b-flash"
+                ]
+              },
+              {
+                "group": "B Site",
+                "pages": [
+                  "cs2/lineup/cache/flashes/b-site-from-sun-roomtoxic-flash"
+                ]
+              },
+              {
+                "group": "Highway/White Box",
+                "pages": [
+                  "cs2/lineup/cache/flashes/highwaywhite-box-from-mid-vent-flash"
+                ]
+              },
+              {
+                "group": "Mid",
+                "pages": [
+                  "cs2/lineup/cache/flashes/mid-from-outside-a-main-flash"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "手雷 (1)",
+            "pages": [
+              {
+                "group": "Mid Heaven/Outside A Main",
+                "pages": [
+                  "cs2/lineup/cache/grenades/mid-heavenoutside-a-main-from-mid-connectorz-he"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Nuke",
+        "groups": [
+          {
+            "group": "概览",
+            "pages": [
+              "cs2/lineup/nuke/overview"
+            ]
+          },
+          {
+            "group": "烟雾弹 (16)",
+            "pages": [
+              {
+                "group": "A Heaven",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/a-heaven-from-silo-smoke"
+                ]
+              },
+              {
+                "group": "Close Outside",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/close-outside-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Credit",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/credit-from-outside-smoke"
+                ]
+              },
+              {
+                "group": "Far Wall",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/far-wall-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Garage",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/garage-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Hut",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/hut-from-a-heaven-smoke"
+                ]
+              },
+              {
+                "group": "Left Diagonal",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/left-diagonal-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Lockers",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/lockers-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Main",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/main-from-squeaky-smoke"
+                ]
+              },
+              {
+                "group": "Middle Wall",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/middle-wall-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Ramp",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/ramp-from-trophy-smoke"
+                ]
+              },
+              {
+                "group": "Right Diagonal",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/right-diagonal-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Squeaky",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/squeaky-from-a-rafter-smoke"
+                ]
+              },
+              {
+                "group": "Top Main",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/top-main-from-t-spawn-smoke"
+                ]
+              },
+              {
+                "group": "Trophy",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/trophy-from-ramp-smoke"
+                ]
+              },
+              {
+                "group": "Vent",
+                "pages": [
+                  "cs2/lineup/nuke/smokes/vent-from-t-spawn-smoke"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "燃烧瓶 (T) (6)",
+            "pages": [
+              {
+                "group": "Top Hut",
+                "pages": [
+                  "cs2/lineup/nuke/molotovs/top-hut-from-t-roof-molotov",
+                  "cs2/lineup/nuke/molotovs/top-hut-from-t-spawnroof-molotov"
+                ]
+              },
+              {
+                "group": "A Site",
+                "pages": [
+                  "cs2/lineup/nuke/molotovs/a-site-from-t-roof-molotov"
+                ]
+              },
+              {
+                "group": "Double Stairs",
+                "pages": [
+                  "cs2/lineup/nuke/molotovs/double-stairs-from-secret-molotov"
+                ]
+              },
+              {
+                "group": "Mustang",
+                "pages": [
+                  "cs2/lineup/nuke/molotovs/mustang-from-t-roof-molotov"
+                ]
+              },
+              {
+                "group": "Secret",
+                "pages": [
+                  "cs2/lineup/nuke/molotovs/secret-from-t-outside-molotov"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "燃烧弹 (CT) (6)",
+            "pages": [
+              {
+                "group": "B Dark",
+                "pages": [
+                  "cs2/lineup/nuke/incendiaries/b-dark-from-ramp-incendiary"
+                ]
+              },
+              {
+                "group": "Hut",
+                "pages": [
+                  "cs2/lineup/nuke/incendiaries/hut-from-a-heaven-incendiary"
+                ]
+              },
+              {
+                "group": "Secret Cross",
+                "pages": [
+                  "cs2/lineup/nuke/incendiaries/secret-cross-from-main-incendiary"
+                ]
+              },
+              {
+                "group": "Silo",
+                "pages": [
+                  "cs2/lineup/nuke/incendiaries/silo-from-main-incendiary"
+                ]
+              },
+              {
+                "group": "Squeaky",
+                "pages": [
+                  "cs2/lineup/nuke/incendiaries/squeaky-from-a-heaven-incendiary"
+                ]
+              },
+              {
+                "group": "T Outside",
+                "pages": [
+                  "cs2/lineup/nuke/incendiaries/t-outside-from-ct-outside-incendiary"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "闪光弹 (10)",
+            "pages": [
+              {
+                "group": "A Site",
+                "pages": [
+                  "cs2/lineup/nuke/flashes/a-site-from-a-heaven-flash",
+                  "cs2/lineup/nuke/flashes/a-site-from-ct-spawn-flash",
+                  "cs2/lineup/nuke/flashes/a-site-from-t-roof-flash",
+                  "cs2/lineup/nuke/flashes/a-site-from-t-spawn-flash"
+                ]
+              },
+              {
+                "group": "Main",
+                "pages": [
+                  "cs2/lineup/nuke/flashes/main-from-secret-flash",
+                  "cs2/lineup/nuke/flashes/main-from-top-main-flash"
+                ]
+              },
+              {
+                "group": "Big Red",
+                "pages": [
+                  "cs2/lineup/nuke/flashes/big-red-from-close-outside-flash"
+                ]
+              },
+              {
+                "group": "Lobby",
+                "pages": [
+                  "cs2/lineup/nuke/flashes/lobby-from-a-heaven-flash"
+                ]
+              },
+              {
+                "group": "Ramp",
+                "pages": [
+                  "cs2/lineup/nuke/flashes/ramp-from-trophy-flash"
+                ]
+              },
+              {
+                "group": "Vent",
+                "pages": [
+                  "cs2/lineup/nuke/flashes/vent-from-tetris-flash"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "手雷 (1)",
+            "pages": [
+              {
+                "group": "Silo",
+                "pages": [
+                  "cs2/lineup/nuke/grenades/silo-from-a-rafter-he"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ]
   }

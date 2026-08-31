@@ -1,45 +1,33 @@
-# cs2
+# GAMES
 
-Use the starter kit to get your docs deployed and ready to customize.
+CS2 道具点位库，基于 [Mintlify](https://mintlify.com) 构建。
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+按地图分为三个 tab：**Dust2** / **Inferno** / **Mirage**，每张图下按道具类型（烟雾弹 / 燃烧瓶 / 闪光弹 / 手雷）和区域（A / B / 中路等）组织。
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+## 本地预览
 
-[**Follow the full quickstart guide**](https://starter.mintlify.com/quickstart)
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
+```bash
 npm i -g mint
-```
-
-Run the following command at the root of your documentation, where your `docs.json` is located:
-
-```
 mint dev
 ```
 
-View your local preview at `http://localhost:3000`.
+打开 http://localhost:3000。
 
-## Publishing changes
+## 目录结构
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+```
+docs.json                     # 导航配置，改动点位后需同步
+cs2/lineup/<地图>/overview.mdx  # 每张图的概览页
+cs2/lineup/<地图>/<道具>/<区域>/<点位>.mdx
+cs2/images/maps/              # 地图俯视图
+cs2/images/lineups/           # 点位截图（站位 / 瞄准点）
+```
 
-## Need help?
+## 补充一个点位
 
-### Troubleshooting
+1. 打开对应的 `.mdx`，填写「投掷方式」表格里的站位、瞄准点、投掷方式。
+2. 把游戏内截图放进 `cs2/images/lineups/<地图>/<道具>/<区域>/`，
+   命名为 `<点位>-stand.jpg`（站位）和 `<点位>-aim.jpg`（瞄准点）。
+3. 删掉页面里的 `<Note>` 提示，取消下方 `{/* ... */}` 注释块。
 
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
-
-### Resources
-
-- [Mintlify documentation](https://mintlify.com/docs)
-- [Mintlify community](https://mintlify.com/community)
+新增点位时，除了建 `.mdx` 文件，还要把页面路径加进 `docs.json` 的对应分组。
